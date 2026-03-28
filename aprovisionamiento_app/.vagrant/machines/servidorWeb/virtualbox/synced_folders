@@ -1,0 +1,1 @@
+{"virtualbox":{"/home/vagrant/sincronizado":{"guestpath":"/home/vagrant/sincronizado","hostpath":"C:/Users/moren/Comp_Nube/Sincronizado","disabled":false,"__vagrantfile":true},"/vagrant":{"guestpath":"/vagrant","hostpath":"C:/Users/moren/Comp_Nube/app/aprovisionamiento_app","disabled":false,"__vagrantfile":true}}}
